@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FAF7F2;
+    --bg-card: #FFFFFF;
+    --bg-card-elevated: #FDFBF8;
+    --text-primary: #0B1329;
+    --text-secondary: #64748B;
+    --border-color: #E6E0D6;
+    --accent-lavender: #8B5CF6;
+    --accent-green: #10B981;
+    --accent-navy: #0B1329;
+  }
+
+  .dark {
+    --bg-primary: #070D1B;
+    --bg-card: #0E172F;
+    --bg-card-elevated: #142142;
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --border-color: #1F2E52;
+    --accent-lavender: #A78BFA;
+    --accent-green: #34D399;
+    --accent-navy: #FAF7F2;
+  }
+
+  * {
+    border-color: var(--border-color);
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+/* Glassmorphism & Card Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.dark .glass-panel {
+  background: rgba(14, 23, 47, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.premium-gradient-card {
+  background: linear-gradient(135deg, #0B1329 0%, #172554 50%, #1E1B4B 100%);
+}
+
+.lavender-glow {
+  box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.3);
+}
+
+.emerald-glow {
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.3);
+}
+
+/* Smooth Transitions */
+button, a, input, select {
+  transition: all 0.15s ease-in-out;
+}
